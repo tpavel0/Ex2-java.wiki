@@ -5,10 +5,10 @@ in addition to all of that , there are many functions you can use on the Graphs 
 
 ### Data Structure classes ### 
 
-1. ## nodes + edges ##   
+1. ## nodes + edges   
 basic form of data Object oriented - contains needed information to construct graph.
 
-## nodes Contains:## 
+## nodes Contains:
 int key - the number of the node -act as primeKey.
 int tag - assistant tag for functions.
 double weight - weight of the node.
@@ -17,7 +17,7 @@ Point3D location - node location on the graph.
 
 as well as get/set functions
 
-## edge contains ## 
+## edge contains 
 int src - the source node of this edge.
 int dest - the destination node of this edge
 int tag - assistant tag for functions.
@@ -32,11 +32,11 @@ int MC (mode counter).
 
 as well as other function like get/set/remove/add/connect and etc.
 
-### Algorithms class ###  
-## Contains Parameters## 
+### Algorithms class  
+## Contains Parameters 
 DGraph graph -which is the graph we want to draw or do others activities on it.
 
-## Methods ## 
+## Methods 
 the methods we told to make(since it implements graph_algorithms) as well as get/set and some extra
 methods like DFS algorithm and Dijkstra algorithm. 
 
