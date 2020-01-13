@@ -9,20 +9,20 @@ in addition to all of that , there are many functions you can use on the Graphs 
 basic form of data Object oriented - contains needed information to construct graph.
 
 ## nodes Contains:
-int key - the number of the node -act as primeKey.
-int tag - assistant tag for functions.
-double weight - weight of the node.
-String info - save info (can be empty).
-Point3D location - node location on the graph.
+1. int key - the number of the node -act as primeKey.
+2. int tag - assistant tag for functions.
+3. double weight - weight of the node.
+4. String info - save info (can be empty).
+5. Point3D location - node location on the graph.
 
 as well as get/set functions
 
 ## edge contains 
-int src - the source node of this edge.
-int dest - the destination node of this edge
-int tag - assistant tag for functions.
-double weight - the weight of the edge.
-String info - save info (can be empty).
+1. int src - the source node of this edge.
+1. int dest - the destination node of this edge
+1. int tag - assistant tag for functions.
+1. double weight - the weight of the edge.
+1. String info - save info (can be empty).
 
 ## DGraph contains ## 
 HashMap<Integer, node_data> nodesMap - contain all the nodes in the graph.
